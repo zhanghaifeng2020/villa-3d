@@ -1,0 +1,7 @@
+services:
+  villa-3d:
+    build: .
+    container_name: villa-3d
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:5178:80"
